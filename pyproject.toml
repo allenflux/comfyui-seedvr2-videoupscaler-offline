@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-seedvr2-videoupscaler-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-SeedVR2_VideoUpscaler with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "2.5.25"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-seedvr2-videoupscaler-offline"
+Upstream = "https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-SeedVR2_VideoUpscaler (Offline)"
+Icon = ""
