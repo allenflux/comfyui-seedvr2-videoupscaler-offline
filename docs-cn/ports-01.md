@@ -1,4 +1,4 @@
-# ComfyUI-SeedVR2\_VideoUpscaler · 接线图册
+# SeedVR2 Video Upscaler · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -15,17 +15,7 @@
 
 工作流标识 `SeedVR2LoadDiTModel`　·　菜单 `SEEDVR2`
 
-```mermaid
-flowchart LR
-    N["SeedVR2 (Down)Load DiT Model"]
-    A["model · COMBO<br/>device · COMBO"] -->|必填| N
-    B["blocks_to_swap · INT<br/>swap_io_components · BOOLEAN<br/>offload_device · COMBO<br/>cache_model · BOOLEAN<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["SEEDVR2_DIT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SeedVR2 (Down)Load DiT Model · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,17 +35,7 @@ flowchart LR
 
 工作流标识 `SeedVR2LoadVAEModel`　·　菜单 `SEEDVR2`
 
-```mermaid
-flowchart LR
-    N["SeedVR2 (Down)Load VAE Model"]
-    A["model · COMBO<br/>device · COMBO"] -->|必填| N
-    B["encode_tiled · BOOLEAN<br/>encode_tile_size · INT<br/>encode_tile_overlap · INT<br/>decode_tiled · BOOLEAN<br/>另有 6 项"] -->|可选| N
-    N -->|输出| Z["SEEDVR2_VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SeedVR2 (Down)Load VAE Model · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -79,15 +59,7 @@ flowchart LR
 
 工作流标识 `SeedVR2TorchCompileSettings`　·　菜单 `SEEDVR2`
 
-```mermaid
-flowchart LR
-    N["SeedVR2 Torch Compile Settings"]
-    A["backend · COMBO<br/>mode · COMBO<br/>fullgraph · BOOLEAN<br/>dynamic · BOOLEAN<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["TORCH_COMPILE_ARGS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SeedVR2 Torch Compile Settings · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -105,17 +77,7 @@ flowchart LR
 
 工作流标识 `SeedVR2VideoUpscaler`　·　菜单 `SEEDVR2`
 
-```mermaid
-flowchart LR
-    N["SeedVR2 Video Upscaler (v2.5.24)"]
-    A["image · IMAGE<br/>dit · SEEDVR2_DIT<br/>vae · SEEDVR2_VAE<br/>seed · INT<br/>另有 5 项"] -->|必填| N
-    B["temporal_overlap · INT<br/>prepend_frames · INT<br/>input_noise_scale · FLOAT<br/>latent_noise_scale · FLOAT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SeedVR2 Video Upscaler (v2.5.24) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
